@@ -1,3 +1,5 @@
+![Apify B2B MCP & n8n Starters](assets/starter-kit-banner.png)
+
 # Apify B2B Starter Templates: n8n, Make, MCP, Python and Node.js
 
 Ready-to-use templates for five pay-per-event Apify Actors that turn official public records into structured JSON: EU and UK public tenders, SEC Form D funding filings, French BODACC company events, and academic papers from OpenAlex, PubMed and arXiv.

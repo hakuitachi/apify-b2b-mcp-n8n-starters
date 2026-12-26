@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="640" viewBox="0 0 1600 640" role="img" aria-labelledby="title desc">
+  <title id="title">Apify B2B starter templates workflow</title>
+  <desc id="desc">Official public records are collected by five Apify Actors and returned as structured JSON to n8n, Make, MCP clients, Python and Node.js.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E1A2B"/>
+      <stop offset="1" stop-color="#16324A"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8FB4C9"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="640" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1600" height="8" fill="#3DDC97"/>
+
+  <text x="80" y="92" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="46" font-weight="700" fill="#F4F7FB">Apify B2B starter templates</text>
+  <text x="80" y="140" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="24" fill="#C5D5E4">n8n workflows, Make payloads, MCP client configs, and Python and Node.js scripts</text>
+
+  <!-- column 1 -->
+  <rect x="80" y="196" width="400" height="340" rx="18" fill="#12263A" stroke="#2C4C66" stroke-width="2"/>
+  <text x="108" y="246" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="18" font-weight="700" letter-spacing="1.5" fill="#3DDC97">1  SOURCES</text>
+  <text x="108" y="292" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="28" font-weight="700" fill="#F4F7FB">Official public records</text>
+  <g font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="22" fill="#D5E2EE">
+    <text x="108" y="346">EU TED procurement notices</text>
+    <text x="108" y="386">UK Find a Tender and Contracts Finder</text>
+    <text x="108" y="426">SEC Form D and Form D/A filings</text>
+    <text x="108" y="466">French BODACC legal announcements</text>
+    <text x="108" y="506">OpenAlex, PubMed and arXiv</text>
+  </g>
+
+  <!-- arrows -->
+  <line x1="496" y1="366" x2="556" y2="366" stroke="#8FB4C9" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="1044" y1="366" x2="1104" y2="366" stroke="#8FB4C9" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- column 2 -->
+  <rect x="572" y="196" width="456" height="340" rx="18" fill="#12263A" stroke="#2C4C66" stroke-width="2"/>
+  <text x="600" y="246" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="18" font-weight="700" letter-spacing="1.5" fill="#3DDC97">2  APIFY ACTORS</text>
+  <text x="600" y="292" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="28" font-weight="700" fill="#F4F7FB">Five pay-per-event Actors</text>
+  <g font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="22" fill="#D5E2EE">
+    <text x="600" y="346">EU TED tender and deadline monitor</text>
+    <text x="600" y="386">UK tender and contract award monitor</text>
+    <text x="600" y="426">SEC Form D funding monitor</text>
+    <text x="600" y="466">French BODACC company events monitor</text>
+    <text x="600" y="506">Academic paper search MCP</text>
+  </g>
+
+  <!-- column 3 -->
+  <rect x="1120" y="196" width="400" height="340" rx="18" fill="#12263A" stroke="#2C4C66" stroke-width="2"/>
+  <text x="1148" y="246" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="18" font-weight="700" letter-spacing="1.5" fill="#3DDC97">3  YOUR WORKFLOW</text>
+  <text x="1148" y="292" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="28" font-weight="700" fill="#F4F7FB">Structured JSON output</text>
+  <g font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="22" fill="#D5E2EE">
+    <text x="1148" y="346">n8n workflow JSON</text>
+    <text x="1148" y="386">Make HTTP request payloads</text>
+    <text x="1148" y="426">Cursor and Claude Desktop MCP</text>
+    <text x="1148" y="466">Python script</text>
+    <text x="1148" y="506">Node.js script</text>
+  </g>
+
+  <text x="80" y="592" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="20" fill="#9BB0C3">Each template uses your own Apify API token. Runs are billed to that Apify account.</text>
+</svg>
