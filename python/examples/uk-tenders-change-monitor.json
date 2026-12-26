@@ -1,0 +1,16 @@
+{
+  "sources": "both",
+  "mode": "search",
+  "keywords": [
+    "software"
+  ],
+  "cpvPrefixes": [
+    "72",
+    "48"
+  ],
+  "stages": [
+    "tender",
+    "award"
+  ],
+  "maxResults": 50
+}

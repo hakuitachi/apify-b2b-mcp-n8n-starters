@@ -1,0 +1,7 @@
+{
+  "mode": "search",
+  "department": "75",
+  "maxResults": 15,
+  "enrichCompanies": true,
+  "includeFinancials": true
+}

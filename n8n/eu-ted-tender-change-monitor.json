@@ -1,0 +1,103 @@
+{
+  "name": "EU TED Tender Alerts & Deadline Change Monitor (hakuitachi/eu-ted-tender-change-monitor)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "736584b5-720b-594d-a380-0ea0dba8382d",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "daysInterval": 1,
+              "triggerAtHour": 7
+            }
+          ]
+        }
+      },
+      "id": "3221880d-edb3-528a-9ebb-8fc6fe509a6b",
+      "name": "Daily Schedule",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/hakuitachi~eu-ted-tender-change-monitor/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.APIFY_TOKEN }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"keywords\": [\n    \"software\"\n  ],\n  \"cpvCodes\": [\n    \"72000000\"\n  ],\n  \"countries\": [\n    \"DEU\",\n    \"FRA\",\n    \"NLD\"\n  ],\n  \"noticeTypes\": [\n    \"contract notice\"\n  ],\n  \"publishedSinceDays\": 7,\n  \"maxItems\": 50,\n  \"trackChanges\": false\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "53457d7d-b103-5a1c-b7fc-51536e4e3c64",
+      "name": "Run eu-ted-tender-change-monitor",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        320,
+        100
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run eu-ted-tender-change-monitor",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Daily Schedule": {
+      "main": [
+        [
+          {
+            "node": "Run eu-ted-tender-change-monitor",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": true
+  },
+  "pinData": {},
+  "tags": []
+}

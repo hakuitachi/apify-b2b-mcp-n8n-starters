@@ -1,0 +1,103 @@
+{
+  "name": "UK Tender & Contract Award Alerts: Find a Tender + Contracts Finder (hakuitachi/uk-tenders-change-monitor)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "6f808711-fd4e-50dc-b64f-c85400069ac2",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "daysInterval": 1,
+              "triggerAtHour": 7
+            }
+          ]
+        }
+      },
+      "id": "63fd3803-d1fd-5378-98c8-24f6424b80ba",
+      "name": "Daily Schedule",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/hakuitachi~uk-tenders-change-monitor/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.APIFY_TOKEN }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"sources\": \"both\",\n  \"mode\": \"search\",\n  \"keywords\": [\n    \"software\"\n  ],\n  \"cpvPrefixes\": [\n    \"72\",\n    \"48\"\n  ],\n  \"stages\": [\n    \"tender\",\n    \"award\"\n  ],\n  \"maxResults\": 50\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "c18df382-6f95-52b7-97a5-b579985c26e9",
+      "name": "Run uk-tenders-change-monitor",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        320,
+        100
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run uk-tenders-change-monitor",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Daily Schedule": {
+      "main": [
+        [
+          {
+            "node": "Run uk-tenders-change-monitor",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": true
+  },
+  "pinData": {},
+  "tags": []
+}

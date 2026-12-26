@@ -1,0 +1,44 @@
+{
+  "actor": "hakuitachi/sec-form-d-funding-monitor",
+  "actorId": "kRfsbmYRiJkNWmTXa",
+  "title": "SEC Form D Startup Funding Leads & New Raise Monitor",
+  "storeUrl": "https://apify.com/hakuitachi/sec-form-d-funding-monitor",
+  "whatThisInputReturns": "Recent SEC Form D and Form D/A funding events, leaving out pooled investment funds.",
+  "apifyModule": {
+    "app": "Apify",
+    "module": "Run an Actor",
+    "actor": "hakuitachi/sec-form-d-funding-monitor",
+    "runSynchronously": true,
+    "inputBody": {
+      "mode": "search",
+      "excludeFunds": true,
+      "includeAmendments": true,
+      "maxResults": 50
+    }
+  },
+  "httpModule": {
+    "app": "HTTP",
+    "module": "Make a request",
+    "method": "POST",
+    "url": "https://api.apify.com/v2/acts/hakuitachi~sec-form-d-funding-monitor/run-sync-get-dataset-items",
+    "headers": [
+      {
+        "name": "Authorization",
+        "value": "Bearer <YOUR_APIFY_TOKEN>"
+      },
+      {
+        "name": "Content-Type",
+        "value": "application/json"
+      }
+    ],
+    "bodyType": "Raw",
+    "contentType": "JSON (application/json)",
+    "requestContent": {
+      "mode": "search",
+      "excludeFunds": true,
+      "includeAmendments": true,
+      "maxResults": 50
+    },
+    "parseResponse": true
+  }
+}

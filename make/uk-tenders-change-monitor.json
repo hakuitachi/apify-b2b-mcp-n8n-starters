@@ -1,0 +1,64 @@
+{
+  "actor": "hakuitachi/uk-tenders-change-monitor",
+  "actorId": "WCLxUI4iyumhwVF3R",
+  "title": "UK Tender & Contract Award Alerts: Find a Tender + Contracts Finder",
+  "storeUrl": "https://apify.com/hakuitachi/uk-tenders-change-monitor",
+  "whatThisInputReturns": "Newest UK software tender and award notices from Find a Tender Service and Contracts Finder, deduplicated by OCID.",
+  "apifyModule": {
+    "app": "Apify",
+    "module": "Run an Actor",
+    "actor": "hakuitachi/uk-tenders-change-monitor",
+    "runSynchronously": true,
+    "inputBody": {
+      "sources": "both",
+      "mode": "search",
+      "keywords": [
+        "software"
+      ],
+      "cpvPrefixes": [
+        "72",
+        "48"
+      ],
+      "stages": [
+        "tender",
+        "award"
+      ],
+      "maxResults": 50
+    }
+  },
+  "httpModule": {
+    "app": "HTTP",
+    "module": "Make a request",
+    "method": "POST",
+    "url": "https://api.apify.com/v2/acts/hakuitachi~uk-tenders-change-monitor/run-sync-get-dataset-items",
+    "headers": [
+      {
+        "name": "Authorization",
+        "value": "Bearer <YOUR_APIFY_TOKEN>"
+      },
+      {
+        "name": "Content-Type",
+        "value": "application/json"
+      }
+    ],
+    "bodyType": "Raw",
+    "contentType": "JSON (application/json)",
+    "requestContent": {
+      "sources": "both",
+      "mode": "search",
+      "keywords": [
+        "software"
+      ],
+      "cpvPrefixes": [
+        "72",
+        "48"
+      ],
+      "stages": [
+        "tender",
+        "award"
+      ],
+      "maxResults": 50
+    },
+    "parseResponse": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "keywords": [
+    "software"
+  ],
+  "cpvCodes": [
+    "72000000"
+  ],
+  "countries": [
+    "DEU",
+    "FRA",
+    "NLD"
+  ],
+  "noticeTypes": [
+    "contract notice"
+  ],
+  "publishedSinceDays": 7,
+  "maxItems": 50,
+  "trackChanges": false
+}

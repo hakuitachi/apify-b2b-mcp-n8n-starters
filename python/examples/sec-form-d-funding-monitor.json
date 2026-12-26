@@ -1,0 +1,6 @@
+{
+  "mode": "search",
+  "excludeFunds": true,
+  "includeAmendments": true,
+  "maxResults": 50
+}

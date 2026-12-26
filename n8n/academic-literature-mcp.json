@@ -1,0 +1,103 @@
+{
+  "name": "Academic Paper Search MCP: OpenAlex, PubMed & arXiv (hakuitachi/academic-literature-mcp)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "d725576d-2713-5b77-bcd7-0f8037d774b8",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "daysInterval": 1,
+              "triggerAtHour": 7
+            }
+          ]
+        }
+      },
+      "id": "9a77d6c9-0d1a-55a9-b099-f602e603a4d2",
+      "name": "Daily Schedule",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/hakuitachi~academic-literature-mcp/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.APIFY_TOKEN }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"action\": \"search_papers\",\n  \"query\": \"CRISPR gene editing\",\n  \"sources\": [\n    \"openalex\",\n    \"pubmed\",\n    \"arxiv\"\n  ],\n  \"sortBy\": \"relevance\",\n  \"maxResultsPerSource\": 10\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "797953dd-32dd-501f-be5f-cbdc9cad82d3",
+      "name": "Run academic-literature-mcp",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        320,
+        100
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run academic-literature-mcp",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Daily Schedule": {
+      "main": [
+        [
+          {
+            "node": "Run academic-literature-mcp",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": true
+  },
+  "pinData": {},
+  "tags": []
+}

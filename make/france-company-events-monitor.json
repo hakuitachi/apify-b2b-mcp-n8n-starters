@@ -1,0 +1,46 @@
+{
+  "actor": "hakuitachi/france-company-events-monitor",
+  "actorId": "zxhjVDv1jBuedpmJz",
+  "title": "French Company Insolvency & BODACC Legal Events Monitor",
+  "storeUrl": "https://apify.com/hakuitachi/france-company-events-monitor",
+  "whatThisInputReturns": "Recent BODACC legal events for legal entities in Paris (department 75), with company profiles and public financials.",
+  "apifyModule": {
+    "app": "Apify",
+    "module": "Run an Actor",
+    "actor": "hakuitachi/france-company-events-monitor",
+    "runSynchronously": true,
+    "inputBody": {
+      "mode": "search",
+      "department": "75",
+      "maxResults": 15,
+      "enrichCompanies": true,
+      "includeFinancials": true
+    }
+  },
+  "httpModule": {
+    "app": "HTTP",
+    "module": "Make a request",
+    "method": "POST",
+    "url": "https://api.apify.com/v2/acts/hakuitachi~france-company-events-monitor/run-sync-get-dataset-items",
+    "headers": [
+      {
+        "name": "Authorization",
+        "value": "Bearer <YOUR_APIFY_TOKEN>"
+      },
+      {
+        "name": "Content-Type",
+        "value": "application/json"
+      }
+    ],
+    "bodyType": "Raw",
+    "contentType": "JSON (application/json)",
+    "requestContent": {
+      "mode": "search",
+      "department": "75",
+      "maxResults": 15,
+      "enrichCompanies": true,
+      "includeFinancials": true
+    },
+    "parseResponse": true
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "actor": "hakuitachi/eu-ted-tender-change-monitor",
+  "actorId": "s1NWtQtpKJWPXGSHY",
+  "title": "EU TED Tender Alerts & Deadline Change Monitor",
+  "storeUrl": "https://apify.com/hakuitachi/eu-ted-tender-change-monitor",
+  "whatThisInputReturns": "EU software contract notices (CPV 72000000) published in the last 7 days by buyers in Germany, France and the Netherlands.",
+  "apifyModule": {
+    "app": "Apify",
+    "module": "Run an Actor",
+    "actor": "hakuitachi/eu-ted-tender-change-monitor",
+    "runSynchronously": true,
+    "inputBody": {
+      "keywords": [
+        "software"
+      ],
+      "cpvCodes": [
+        "72000000"
+      ],
+      "countries": [
+        "DEU",
+        "FRA",
+        "NLD"
+      ],
+      "noticeTypes": [
+        "contract notice"
+      ],
+      "publishedSinceDays": 7,
+      "maxItems": 50,
+      "trackChanges": false
+    }
+  },
+  "httpModule": {
+    "app": "HTTP",
+    "module": "Make a request",
+    "method": "POST",
+    "url": "https://api.apify.com/v2/acts/hakuitachi~eu-ted-tender-change-monitor/run-sync-get-dataset-items",
+    "headers": [
+      {
+        "name": "Authorization",
+        "value": "Bearer <YOUR_APIFY_TOKEN>"
+      },
+      {
+        "name": "Content-Type",
+        "value": "application/json"
+      }
+    ],
+    "bodyType": "Raw",
+    "contentType": "JSON (application/json)",
+    "requestContent": {
+      "keywords": [
+        "software"
+      ],
+      "cpvCodes": [
+        "72000000"
+      ],
+      "countries": [
+        "DEU",
+        "FRA",
+        "NLD"
+      ],
+      "noticeTypes": [
+        "contract notice"
+      ],
+      "publishedSinceDays": 7,
+      "maxItems": 50,
+      "trackChanges": false
+    },
+    "parseResponse": true
+  }
+}

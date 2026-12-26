@@ -1,0 +1,54 @@
+{
+  "actor": "hakuitachi/academic-literature-mcp",
+  "actorId": "R9zezbxmf1kwOlHO8",
+  "title": "Academic Paper Search MCP: OpenAlex, PubMed & arXiv",
+  "storeUrl": "https://apify.com/hakuitachi/academic-literature-mcp",
+  "whatThisInputReturns": "CRISPR gene editing papers from OpenAlex, PubMed and arXiv, merged into one deduplicated list.",
+  "apifyModule": {
+    "app": "Apify",
+    "module": "Run an Actor",
+    "actor": "hakuitachi/academic-literature-mcp",
+    "runSynchronously": true,
+    "inputBody": {
+      "action": "search_papers",
+      "query": "CRISPR gene editing",
+      "sources": [
+        "openalex",
+        "pubmed",
+        "arxiv"
+      ],
+      "sortBy": "relevance",
+      "maxResultsPerSource": 10
+    }
+  },
+  "httpModule": {
+    "app": "HTTP",
+    "module": "Make a request",
+    "method": "POST",
+    "url": "https://api.apify.com/v2/acts/hakuitachi~academic-literature-mcp/run-sync-get-dataset-items",
+    "headers": [
+      {
+        "name": "Authorization",
+        "value": "Bearer <YOUR_APIFY_TOKEN>"
+      },
+      {
+        "name": "Content-Type",
+        "value": "application/json"
+      }
+    ],
+    "bodyType": "Raw",
+    "contentType": "JSON (application/json)",
+    "requestContent": {
+      "action": "search_papers",
+      "query": "CRISPR gene editing",
+      "sources": [
+        "openalex",
+        "pubmed",
+        "arxiv"
+      ],
+      "sortBy": "relevance",
+      "maxResultsPerSource": 10
+    },
+    "parseResponse": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "apify-b2b-mcp-n8n-starters",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-dependency Node.js runner for five hakuitachi Apify Actors.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "list": "node run-actor.mjs --list",
+    "run-actor": "node run-actor.mjs"
+  },
+  "license": "MIT"
+}

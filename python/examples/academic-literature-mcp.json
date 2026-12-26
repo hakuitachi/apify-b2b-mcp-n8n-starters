@@ -1,0 +1,11 @@
+{
+  "action": "search_papers",
+  "query": "CRISPR gene editing",
+  "sources": [
+    "openalex",
+    "pubmed",
+    "arxiv"
+  ],
+  "sortBy": "relevance",
+  "maxResultsPerSource": 10
+}
