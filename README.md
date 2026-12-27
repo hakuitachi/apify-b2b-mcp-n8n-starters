@@ -150,3 +150,7 @@ You can cap spending per run with the Apify maximum charge limit.
 ## License
 
 [MIT](LICENSE)
+
+## Hosted tender alerts
+
+If a bid team wants a ready-made daily email of EU software and IT tenders instead of running an Actor, [EuroBid Radar](https://eurobid-radar.vercel.app/?utm_source=github&utm_campaign=apify-b2b-mcp-n8n-starters) sends a workday digest with a 7-day free trial.
