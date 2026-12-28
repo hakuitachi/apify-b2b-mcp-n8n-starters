@@ -146,6 +146,7 @@ You can cap spending per run with the Apify maximum charge limit.
 - [SEC Form D: new operating-company filings from EDGAR](examples/sec-form-d-operating-companies.md): the latest Form D and Form D/A filings, with pooled funds and amendments set aside, sorted by amount sold. Built from official SEC EDGAR feeds without an Actor run.
 - [EU software tender shortlist from TED](https://github.com/hakuitachi/gov-finance-agent-skills/blob/main/examples/eu-software-tender-shortlist.md): one week of CPV 722* contract notices cleaned to IT-only notices with open deadlines.
 - [Literature-review seed search](https://github.com/hakuitachi/gov-finance-agent-skills/blob/main/examples/literature-review-search.md): one review question searched in PubMed, arXiv and Crossref, deduplicated and screened into a reading list.
+- [Literature review matrix from the screened list](https://github.com/hakuitachi/gov-finance-agent-skills/blob/main/examples/literature-review-matrix.md): the 22 screened papers as matrix rows, with a downloadable CSV and blank extraction columns.
 
 ## Data sources and limits
 
@@ -164,3 +165,7 @@ If a bid team wants a ready-made daily email of EU software and IT tenders inste
 ## Hosted SEC Form D brief
 
 If a sales, recruiting or investment team wants a ready-made daily email of SEC Form D filings instead of running an Actor, [FormD Pulse](https://formd-pulse-daily.vercel.app/?utm_source=github&utm_campaign=apify-b2b-mcp-n8n-starters) sends a workday brief with operating companies separated from pooled funds, and offers a 7-day free trial.
+
+## Literature review spreadsheet
+
+If you want a ready-made spreadsheet for turning a reading list into a literature review, the [Literature Review Matrix & Research Reading Tracker](https://draftledger.store/products/literature-review-matrix?utm_source=github&utm_campaign=apify-b2b-mcp-n8n-starters) ($19, one-time, Excel and Google Sheets) has a reading list, a one-row-per-paper matrix and theme counts. It is published by Draft & Ledger, the same publisher as this repository's maintainer.
