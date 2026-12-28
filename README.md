@@ -141,6 +141,12 @@ Calculated from the pay-per-event prices above.
 
 You can cap spending per run with the Apify maximum charge limit.
 
+## Worked examples
+
+- [SEC Form D: new operating-company filings from EDGAR](examples/sec-form-d-operating-companies.md): the latest Form D and Form D/A filings, with pooled funds and amendments set aside, sorted by amount sold. Built from official SEC EDGAR feeds without an Actor run.
+- [EU software tender shortlist from TED](https://github.com/hakuitachi/gov-finance-agent-skills/blob/main/examples/eu-software-tender-shortlist.md): one week of CPV 722* contract notices cleaned to IT-only notices with open deadlines.
+- [Literature-review seed search](https://github.com/hakuitachi/gov-finance-agent-skills/blob/main/examples/literature-review-search.md): one review question searched in PubMed, arXiv and Crossref, deduplicated and screened into a reading list.
+
 ## Data sources and limits
 
 - Sources are official public records and open academic APIs: TED, Find a Tender Service, Contracts Finder, SEC EDGAR, BODACC and the French company register, OpenAlex, PubMed and arXiv.
@@ -154,3 +160,7 @@ You can cap spending per run with the Apify maximum charge limit.
 ## Hosted tender alerts
 
 If a bid team wants a ready-made daily email of EU software and IT tenders instead of running an Actor, [EuroBid Radar](https://eurobid-radar.vercel.app/?utm_source=github&utm_campaign=apify-b2b-mcp-n8n-starters) sends a workday digest with a 7-day free trial.
+
+## Hosted SEC Form D brief
+
+If a sales, recruiting or investment team wants a ready-made daily email of SEC Form D filings instead of running an Actor, [FormD Pulse](https://formd-pulse-daily.vercel.app/?utm_source=github&utm_campaign=apify-b2b-mcp-n8n-starters) sends a workday brief with operating companies separated from pooled funds, and offers a 7-day free trial.
