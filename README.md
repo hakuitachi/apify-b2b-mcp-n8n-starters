@@ -11,9 +11,9 @@ Each template calls the Actor through the Apify API with your own Apify API toke
 | Actor | What you get | Pay-per-event prices (USD) |
 | --- | --- | --- |
 | [EU TED Tender Alerts & Deadline Change Monitor](https://apify.com/hakuitachi/eu-ted-tender-change-monitor) | EU public tenders on TED by keyword, CPV code and buyer country, plus deadline, value, corrigendum and award changes. | Actor start 0.005; tender notice 0.004; change event 0.010 |
-| [UK Tender & Contract Award Alerts: Find a Tender + Contracts Finder](https://apify.com/hakuitachi/uk-tenders-change-monitor) | New and changed UK tenders and contract awards from both UK feeds, deduplicated by OCID. | Actor start 0.005; tender notice 0.005; change event 0.010 |
+| UK Tender & Contract Award Alerts: Find a Tender + Contracts Finder *(unlisted)* | New and changed UK tenders and contract awards from both UK feeds, deduplicated by OCID. | Actor start 0.005; tender notice 0.005; change event 0.010 |
 | [SEC Form D Startup Funding Leads & New Raise Monitor](https://apify.com/hakuitachi/sec-form-d-funding-monitor) | Company-level funding events from SEC Form D and Form D/A filings, filterable by industry, state and amount sold. | Actor start 0.005; Form D filing 0.005; Form D/A amendment 0.008 |
-| [French Company Insolvency & BODACC Legal Events Monitor](https://apify.com/hakuitachi/france-company-events-monitor) | BODACC creations, changes, insolvencies, liquidations and accounts filings for legal entities, with optional company profiles. | Actor start 0.005; company event 0.005; insolvency event 0.008; company enrichment 0.008 |
+| French Company Insolvency & BODACC Legal Events Monitor *(unlisted)* | BODACC creations, changes, insolvencies, liquidations and accounts filings for legal entities, with optional company profiles. | Actor start 0.005; company event 0.005; insolvency event 0.008; company enrichment 0.008 |
 | [Academic Paper Search MCP: OpenAlex, PubMed & arXiv](https://apify.com/hakuitachi/academic-literature-mcp) | One deduplicated paper list with DOI, citation counts and open-access links. | Actor start 0.005 per one-shot run; tool call 0.020 |
 
 More developer and research tools: [LabBench Index](https://labbench-index.vercel.app). All Actors by this developer: [apify.com/hakuitachi](https://apify.com/hakuitachi).

@@ -5,9 +5,9 @@ Each file in this folder holds the input body for one Actor, ready to paste into
 | Actor | Payload file |
 | --- | --- |
 | [EU TED Tender Alerts & Deadline Change Monitor](https://apify.com/hakuitachi/eu-ted-tender-change-monitor) | [`eu-ted-tender-change-monitor.json`](eu-ted-tender-change-monitor.json) |
-| [UK Tender & Contract Award Alerts: Find a Tender + Contracts Finder](https://apify.com/hakuitachi/uk-tenders-change-monitor) | [`uk-tenders-change-monitor.json`](uk-tenders-change-monitor.json) |
+| UK Tender & Contract Award Alerts: Find a Tender + Contracts Finder *(unlisted)* | [`uk-tenders-change-monitor.json`](uk-tenders-change-monitor.json) |
 | [SEC Form D Startup Funding Leads & New Raise Monitor](https://apify.com/hakuitachi/sec-form-d-funding-monitor) | [`sec-form-d-funding-monitor.json`](sec-form-d-funding-monitor.json) |
-| [French Company Insolvency & BODACC Legal Events Monitor](https://apify.com/hakuitachi/france-company-events-monitor) | [`france-company-events-monitor.json`](france-company-events-monitor.json) |
+| French Company Insolvency & BODACC Legal Events Monitor *(unlisted)* | [`france-company-events-monitor.json`](france-company-events-monitor.json) |
 | [Academic Paper Search MCP: OpenAlex, PubMed & arXiv](https://apify.com/hakuitachi/academic-literature-mcp) | [`academic-literature-mcp.json`](academic-literature-mcp.json) |
 
 ## Option A: Apify app, "Run an Actor"
