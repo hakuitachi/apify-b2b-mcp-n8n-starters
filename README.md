@@ -2,7 +2,7 @@
 
 # Apify B2B Starter Templates: n8n, Make, MCP, Python and Node.js
 
-Ready-to-use templates for five pay-per-event Apify Actors that turn official public records into structured JSON: EU and UK public tenders, SEC Form D funding filings, French BODACC company events, and academic papers from OpenAlex, PubMed and arXiv.
+Ready-to-use templates for pay-per-event Apify Actors that turn official public records into structured JSON: EU and UK public tenders, SEC Form D funding filings, French BODACC company events, academic papers from OpenAlex, PubMed and arXiv, and US federal contracts.
 
 Each template calls the Actor through the Apify API with your own Apify API token. No other API key is needed.
 
@@ -14,7 +14,8 @@ Each template calls the Actor through the Apify API with your own Apify API toke
 | UK Tender & Contract Award Alerts: Find a Tender + Contracts Finder *(unlisted)* | New and changed UK tenders and contract awards from both UK feeds, deduplicated by OCID. | Actor start 0.005; tender notice 0.005; change event 0.010 |
 | [SEC Form D Startup Funding Leads & New Raise Monitor](https://apify.com/hakuitachi/sec-form-d-funding-monitor) | Company-level funding events from SEC Form D and Form D/A filings, filterable by industry, state and amount sold. | Actor start 0.005; Form D filing 0.005; Form D/A amendment 0.008 |
 | French Company Insolvency & BODACC Legal Events Monitor *(unlisted)* | BODACC creations, changes, insolvencies, liquidations and accounts filings for legal entities, with optional company profiles. | Actor start 0.005; company event 0.005; insolvency event 0.008; company enrichment 0.008 |
-| [Academic Paper Search MCP: OpenAlex, PubMed & arXiv](https://apify.com/hakuitachi/academic-literature-mcp) | One deduplicated paper list with DOI, citation counts and open-access links. | Actor start 0.005 per one-shot run; tool call 0.020 |
+| [Academic Paper Search MCP: OpenAlex, PubMed & arXiv](https://apify.com/hakuitachi/academic-literature-mcp) | One deduplicated paper list with DOI, citation counts and open-access links. | Actor start 0.00005; tool call 0.015; literature report 0.05 (no result, no charge) |
+| [US Federal Contracts & SAM.gov Opportunities Monitor](https://apify.com/hakuitachi/us-federal-contracts-monitor) | Awarded US federal contracts from USAspending.gov with no key, and active SAM.gov opportunities when you supply your own free SAM.gov key. | Actor start 0.0005; contract record 0.002; change event 0.005; award detail enrichment 0.003 (no results, no charge) |
 
 More developer and research tools: [LabBench Index](https://labbench-index.vercel.app). All Actors by this developer: [apify.com/hakuitachi](https://apify.com/hakuitachi).
 
@@ -137,7 +138,8 @@ Calculated from the pay-per-event prices above.
 | SEC Form D | 30 days of daily monitoring: 15 filings and 5 amendments per day | 30 x (0.005 + 15 x 0.005 + 5 x 0.008) | 3.600 |
 | France BODACC | Light daily check: 20 events, no enrichment | 1 x 0.005 + 20 x 0.005 | 0.105 |
 | France BODACC | Medium enriched batch: 50 events, 10 insolvency or liquidation, all enriched | 0.005 + 50 x 0.005 + 10 x 0.008 + 50 x 0.008 | 0.735 |
-| Academic papers | 100 one-shot runs | 100 x (0.005 + 0.020) | 2.500 |
+| Academic papers | 100 one-shot runs, each with one tool call that returns results | 100 x (0.00005 + 0.015) | 1.505 |
+| US federal contracts | 100 awarded-contract records, one run, no enrichment | 0.0005 + 100 x 0.002 | 0.2005 |
 
 You can cap spending per run with the Apify maximum charge limit.
 

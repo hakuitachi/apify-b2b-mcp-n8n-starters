@@ -28,7 +28,7 @@ Each Actor is exposed as one tool named `hakuitachi--<actor>`.
 {
   "mcpServers": {
     "apify-hakuitachi-b2b": {
-      "url": "https://mcp.apify.com/?tools=hakuitachi/eu-ted-tender-change-monitor,hakuitachi/sec-form-d-funding-monitor,hakuitachi/academic-literature-mcp"
+      "url": "https://mcp.apify.com/?tools=hakuitachi/eu-ted-tender-change-monitor,hakuitachi/sec-form-d-funding-monitor,hakuitachi/academic-literature-mcp,hakuitachi/us-federal-contracts-monitor"
     }
   }
 }
