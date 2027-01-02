@@ -19,6 +19,12 @@ Each template calls the Actor through the Apify API with your own Apify API toke
 
 More developer and research tools: [LabBench Index](https://labbench-index.vercel.app). All Actors by this developer: [apify.com/hakuitachi](https://apify.com/hakuitachi).
 
+## Runnable example repositories
+
+- [USPTO patent monitor examples](https://github.com/hakuitachi/uspto-patent-monitor-examples) — Python, Node.js and curl for newly granted USPTO patents.
+- [US federal contracts monitor examples](https://github.com/hakuitachi/us-federal-contracts-monitor-examples) — Python, Node.js and curl for US federal contract awards.
+- [EU TED tender monitor examples](https://github.com/hakuitachi/eu-ted-tender-monitor-examples) — Python, Node.js and curl for EU public tenders.
+
 ### Get an Apify API token
 
 1. Sign in to Apify Console and open **Settings > API & Integrations**.
