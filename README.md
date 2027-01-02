@@ -17,6 +17,8 @@ Each template calls the Actor through the Apify API with your own Apify API toke
 | [Academic Paper Search MCP: OpenAlex, PubMed & arXiv](https://apify.com/hakuitachi/academic-literature-mcp) | One deduplicated paper list with DOI, citation counts and open-access links. | Actor start 0.00005; tool call 0.015; literature report 0.05 (no result, no charge) |
 | [US Federal Contracts & SAM.gov Opportunities Monitor](https://apify.com/hakuitachi/us-federal-contracts-monitor) | Awarded US federal contracts from USAspending.gov with no key, and active SAM.gov opportunities when you supply your own free SAM.gov key. | Actor start 0.0005; contract record 0.002; change event 0.005; award detail enrichment 0.003 (no results, no charge) |
 
+Related Actor: [USPTO Patent Grants, Applications & Trademark Status Monitor](https://apify.com/hakuitachi/uspto-patent-trademark-monitor?utm_source=github&utm_medium=referral&utm_campaign=apify-b2b-mcp-n8n-starters) — monitor weekly USPTO patent grants by technology classification, patent owner or keyword without an API key. Examples: [uspto-patent-monitor-examples](https://github.com/hakuitachi/uspto-patent-monitor-examples).
+
 More developer and research tools: [LabBench Index](https://labbench-index.vercel.app). All Actors by this developer: [apify.com/hakuitachi](https://apify.com/hakuitachi).
 
 ## Runnable example repositories
